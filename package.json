@@ -1,0 +1,19 @@
+{
+  "name": "token-price-calculator",
+  "version": "1.0.0",
+  "description": "Zen-like token cost calculator for Cursor models",
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "test": "echo 'Open tests.html in your browser to run unit tests.'",
+    "test:e2e": "playwright test",
+    "serve": "pnpx serve ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0"
+  },
+  "packageManager": "pnpm@10.30.3+sha512.c961d1e0a2d8e354ecaa5166b822516668b7f44cb5bd95122d590dd81922f606f5473b6d23ec4a5be05e7fcd18e8488d47d978bbe981872f1145d06e9a740017"
+}
